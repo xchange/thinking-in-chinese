@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking in Chinese",
+    "description": "Requires the model to reason in Simplified Chinese on every step and, to keep that rule stable, also asks for Chinese replies. Applies to every agent in this profile; disable the plugin to remove the rule."
+  }
+}

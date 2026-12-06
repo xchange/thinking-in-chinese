@@ -1,0 +1,12 @@
+# Bundle patch for thinking-in-chinese.
+#
+# The plugin registers a persistent system-prompt section that requires
+# Simplified Chinese reasoning. All fields are optional.
+- insert:
+    - id: thinking-in-chinese
+      name: '@local/thinking-in-chinese'
+      # config:
+      #   sectionName: thinking-in-chinese:reasoning-language
+      #   order: 1
+      #   text: |-
+      #     这里写你自己的语言要求正文。
